@@ -25,7 +25,6 @@ class Logger {
       const logEntry = this.formatMessage(level, message, metadata);
       this.logs.push(logEntry);
       
-      // Also output to console for development
       const consoleMethod = level === 'ERROR' ? 'error' : 
                            level === 'WARN' ? 'warn' : 
                            level === 'INFO' ? 'info' : 'log';
@@ -68,7 +67,6 @@ class Logger {
   }
 }
 
-// Create singleton instance
 const logger = new Logger();
 
 export default logger;

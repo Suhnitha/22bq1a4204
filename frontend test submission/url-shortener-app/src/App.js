@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import './App.css';
 
-// Logger implementation (you can import from ../../Logging Middleware/logger.js in real implementation)
 class Logger {
   constructor() {
     this.logs = [];
